@@ -20,7 +20,7 @@
     "test:picker": "tsx scripts/test-picker.ts"
   },
   "dependencies": {
-    "@0glabs/0g-serving-broker": "^0.6.5",
+    "@0glabs/0g-serving-broker": "^0.7.8",
     "@0glabs/0g-ts-sdk": "^0.3.3",
     "@clerk/nextjs": "^6.12.0",
     "@intron_health/intron_transcriber_streaming": "^1.1.1",
